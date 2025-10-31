@@ -35,7 +35,7 @@ Additional Angular modules and libraries are included as required by the project
 ## Project Structure
 
 ```
-bamburi/
+VortexCom/
 ├── src/
 │   ├── app/
 │   │   ├── components/     # Reusable UI components
