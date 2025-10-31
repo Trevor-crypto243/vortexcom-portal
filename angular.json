@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "Bamburi": {
+    "VortexCom": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -19,7 +19,7 @@
           "options": {
             "allowedCommonJsDependencies": ["apexcharts", "bezier-easing"],
             "outputPath": {
-              "base": "dist/Bamburi"
+              "base": "dist/VortexCom"
             },
             "index": "src/index.html",
             "polyfills": ["zone.js"],
@@ -62,10 +62,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "Bamburi:build:production"
+              "buildTarget": "VortexCom:build:production"
             },
             "development": {
-              "buildTarget": "Bamburi:build:development"
+              "buildTarget": "VortexCom:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -73,7 +73,7 @@
         "extract-i18n": {
           "builder": "@angular/build:extract-i18n",
           "options": {
-            "buildTarget": "Bamburi:build"
+            "buildTarget": "VortexCom:build"
           }
         },
         "test": {
