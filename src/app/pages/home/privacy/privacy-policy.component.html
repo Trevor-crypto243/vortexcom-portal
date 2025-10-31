@@ -1,0 +1,16 @@
+<div class="p-4 align-items-center gap-4 row justify-content-center">
+  <!-- Breadcrumb Card -->
+  <app-breadcrumb [title]="breadcrumbTitle" [items]="breadcrumbItems" />
+
+  <!-- Privacy Policy Content -->
+  <mat-card class="cardWithShadow col-12 col-md-10 col-lg-8 p-4">
+    <mat-card-title class="f-s-20 f-w-600 m-b-16 text-primary">
+      {{ breadcrumbTitle }}
+    </mat-card-title>
+
+    <div *ngFor="let section of policySections" class="m-b-16">
+      <h4 class="f-s-16 f-w-600 m-b-8">{{ section.title }}</h4>
+      <p class="text-muted f-s-14" [innerHTML]="section.content"></p>
+    </div>
+  </mat-card>
+</div>

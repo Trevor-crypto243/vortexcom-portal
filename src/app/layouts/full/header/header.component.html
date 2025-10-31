@@ -1,0 +1,176 @@
+<mat-toolbar class="topbar gap-8">
+
+  <!-- =============================================================== -->
+  <!-- Left Section: Menu, Search, Apps -->
+  <!-- =============================================================== -->
+  <div class="d-flex align-items-center gap-10">
+
+    <!-- Menu Icon -->
+    @if (!showToggle) {
+      <button mat-icon-button (click)="toggleMobileNav.emit()" class="d-flex justify-content-center">
+        <i class="iconify icon-22" data-icon="solar:hamburger-menu-line-duotone"></i>
+      </button>
+    }
+
+    <!-- Search -->
+    <button mat-icon-button [matMenuTriggerFor]="searchMenu" aria-label="Search Menu"
+            class="d-flex align-items-center justify-content-center">
+      <i class="iconify icon-22" data-icon="solar:magnifer-line-duotone"></i>
+    </button>
+    <mat-menu #searchMenu="matMenu" class="topbar-dd cardWithShadow p-2">
+      <mat-card class="w-340 p-4">
+        <mat-card-title class="f-s-15 f-w-600 m-b-12">Quick Search</mat-card-title>
+        <mat-form-field appearance="outline" class="w-100">
+          <mat-label>Search system features...</mat-label>
+          <input matInput type="text" placeholder="Type to search..." />
+        </mat-form-field>
+        <div class="m-t-10 f-s-13 text-muted">
+          Try: <span class="f-w-500">users, reports, dashboard</span>
+        </div>
+      </mat-card>
+    </mat-menu>
+
+    <!-- Apps -->
+    <button mat-icon-button [matMenuTriggerFor]="appsMenu" aria-label="Applications"
+            class="d-flex align-items-center justify-content-center">
+      <i class="iconify icon-22" data-icon="solar:widget-line-duotone"></i>
+    </button>
+
+<!--    <mat-menu #appsMenu="matMenu" class="topbar-dd cardWithShadow p-3 wide-menu">-->
+    <mat-menu #appsMenu="matMenu" class="mat-mdc-menu-panel w-[95vw] max-w-md md:w-[740px] md:min-w-[720px] md:max-w-none">
+      <mat-card class="w-720 p-4">
+        <mat-card-title class="f-s-15 f-w-600 m-b-16">Applications</mat-card-title>
+
+        <div class="d-grid" style="
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+          ">
+          <!-- Each App Card -->
+          <mat-card class="p-4 d-flex align-items-start gap-12 hover:bg-light">
+            <div class="rounded-circle p-3 bg-primary text-white d-flex align-items-center justify-content-center">
+              <i class="iconify f-s-24" data-icon="mdi:chat-outline"></i>
+            </div>
+            <div>
+              <div class="f-s-14 f-w-600">Chat</div>
+              <div class="f-s-12 text-muted">Instant communication tool</div>
+            </div>
+          </mat-card>
+
+          <mat-card class="p-4 d-flex align-items-start gap-12 hover:bg-light">
+            <div class="rounded-circle p-3 bg-success text-white d-flex align-items-center justify-content-center">
+              <i class="iconify f-s-24" data-icon="mdi:chart-bar"></i>
+            </div>
+            <div>
+              <div class="f-s-14 f-w-600">Analytics</div>
+              <div class="f-s-12 text-muted">Track performance data</div>
+            </div>
+          </mat-card>
+
+          <mat-card class="p-4 d-flex align-items-start gap-12 hover:bg-light">
+            <div class="rounded-circle p-3 bg-warning text-white d-flex align-items-center justify-content-center">
+              <i class="iconify f-s-24" data-icon="mdi:file-document"></i>
+            </div>
+            <div>
+              <div class="f-s-14 f-w-600">Reports</div>
+              <div class="f-s-12 text-muted">Generate and export summaries</div>
+            </div>
+          </mat-card>
+
+          <mat-card class="p-4 d-flex align-items-start gap-12 hover:bg-light">
+            <div class="rounded-circle p-3 bg-danger text-white d-flex align-items-center justify-content-center">
+              <i class="iconify f-s-24" data-icon="mdi:credit-card-outline"></i>
+            </div>
+            <div>
+              <div class="f-s-14 f-w-600">Billing</div>
+              <div class="f-s-12 text-muted">Manage payments and invoices</div>
+            </div>
+          </mat-card>
+
+          <mat-card class="p-4 d-flex align-items-start gap-12 hover:bg-light">
+            <div class="rounded-circle p-3 bg-info text-white d-flex align-items-center justify-content-center">
+              <i class="iconify f-s-24" data-icon="mdi:cart-outline"></i>
+            </div>
+            <div>
+              <div class="f-s-14 f-w-600">Orders</div>
+              <div class="f-s-12 text-muted">View and track orders</div>
+            </div>
+          </mat-card>
+
+          <mat-card class="p-4 d-flex align-items-start gap-12 hover:bg-light">
+            <div class="rounded-circle p-3 bg-secondary text-white d-flex align-items-center justify-content-center">
+              <i class="iconify f-s-24" data-icon="mdi:history"></i>
+            </div>
+            <div>
+              <div class="f-s-14 f-w-600">History</div>
+              <div class="f-s-12 text-muted">Review past activities</div>
+            </div>
+          </mat-card>
+        </div>
+      </mat-card>
+    </mat-menu>
+
+  </div>
+
+  <!-- Spacer -->
+  <span class="flex-1-auto"></span>
+
+  <!-- =============================================================== -->
+  <!-- Right Section: Notifications & Profile -->
+  <!-- =============================================================== -->
+  <div class="d-flex align-items-center gap-10">
+
+    <!-- Notifications -->
+    <button mat-icon-button [matMenuTriggerFor]="notifMenu" aria-label="Notifications"
+            class="d-flex align-items-center justify-content-center">
+      <div matBadge="3" matBadgeSize="small" matBadgeOverlap="false">
+        <i class="iconify icon-22" data-icon="solar:bell-line-duotone"></i>
+      </div>
+    </button>
+
+    <mat-menu #notifMenu="matMenu" class="topbar-dd cardWithShadow p-2" xPosition="before">
+      <mat-card class="w-340 p-2">
+        <mat-card-title class="f-s-15 f-w-600 m-b-12">Notifications</mat-card-title>
+        <div class="d-grid" style="gap: 8px;">
+          <mat-card class="p-3 bg-light">
+            <div class="d-flex align-items-start gap-8">
+              <i class="iconify f-s-18 text-primary" data-icon="mdi:check-circle-outline"></i>
+              <div>
+                <p class="m-0 f-s-13 f-w-500">System update successful</p>
+                <span class="f-s-12 text-muted">2 mins ago</span>
+              </div>
+            </div>
+          </mat-card>
+          <mat-card class="p-3 bg-light">
+            <div class="d-flex align-items-start gap-8">
+              <i class="iconify f-s-18 text-warning" data-icon="mdi:alert-outline"></i>
+              <div>
+                <p class="m-0 f-s-13 f-w-500">Storage nearing limit</p>
+                <span class="f-s-12 text-muted">10 mins ago</span>
+              </div>
+            </div>
+          </mat-card>
+        </div>
+      </mat-card>
+    </mat-menu>
+
+    <!-- Profile -->
+    <button mat-icon-button [matMenuTriggerFor]="profileMenu" class="d-flex align-items-center justify-content-center">
+      <i class="iconify icon-26" data-icon="solar:user-circle-line-duotone"></i>
+    </button>
+    <mat-menu #profileMenu="matMenu" class="topbar-dd cardWithShadow p-2" xPosition="before">
+      <mat-card class="w-250 p-2">
+        <mat-card-title class="f-s-14 f-w-500 m-b-8">My Account</mat-card-title>
+        <button mat-menu-item>
+          <i class="iconify f-s-18 m-r-8" data-icon="mdi:account-outline"></i> Profile
+        </button>
+        <button mat-menu-item>
+          <i class="iconify f-s-18 m-r-8" data-icon="mdi:settings-outline"></i> Settings
+        </button>
+        <mat-divider></mat-divider>
+        <button mat-stroked-button color="warn" class="w-100 m-t-8">Logout</button>
+      </mat-card>
+    </mat-menu>
+
+  </div>
+</mat-toolbar>
