@@ -1,0 +1,53 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+.logo-container {
+  display: flex;
+  align-items: flex-start;
+  margin: 8px;
+//   background:var(--mat-sys-primary)
+}
+
+.logo-icon {
+  font-size: 2.8rem; /* Large "B" */
+  font-weight: 800;
+  color: #fff; /* Bamburi green */
+  line-height: 1;
+  margin-right: 8px;
+  font-family: 'Roboto', sans-serif;
+}
+
+
+
+
+.bg-primary-bamburi{
+background:var(--mat-sys-primary)!important;
+  }
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.3;
+    color: #fff; /* Bamburi green */
+
+}
+.b-3{
+    text-decoration: none;
+}
+.company-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+    color: #fff; /* Bamburi green */
+
+//   color: #212121;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+    color: #fff; /* Bamburi green */
+
+//   color: rgba(0, 0, 0, 0.54);
+}
