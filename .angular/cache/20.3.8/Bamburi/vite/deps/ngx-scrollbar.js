@@ -9,6 +9,7 @@ import {
   ContentObserver
 } from "./chunk-GX23IRDK.js";
 import "./chunk-5JKFW7ED.js";
+import "./chunk-2ZKSKDON.js";
 import "./chunk-5EG33CFQ.js";
 import {
   Directionality
@@ -16,7 +17,6 @@ import {
 import {
   coerceElement
 } from "./chunk-HMQB5NM2.js";
-import "./chunk-2ZKSKDON.js";
 import {
   Platform
 } from "./chunk-ZI4J2DEW.js";
@@ -88,12 +88,12 @@ import {
   ɵɵstyleProp,
   ɵɵviewQuerySignal
 } from "./chunk-7LFO7CLP.js";
+import "./chunk-JRFR6BLO.js";
 import {
   animationFrameScheduler,
   fromEvent,
   merge
 } from "./chunk-HWYXSU2G.js";
-import "./chunk-JRFR6BLO.js";
 import {
   EMPTY,
   Observable,

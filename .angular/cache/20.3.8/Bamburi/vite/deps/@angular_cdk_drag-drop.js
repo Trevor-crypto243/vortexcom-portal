@@ -8,13 +8,16 @@ import {
   _getShadowRoot
 } from "./chunk-5JKFW7ED.js";
 import {
+  coerceArray
+} from "./chunk-2ZKSKDON.js";
+import {
   CdkScrollable,
   CdkScrollableModule,
   ScrollDispatcher,
   ViewportRuler
-} from "./chunk-HRSDQALR.js";
-import "./chunk-YWVJCCLG.js";
+} from "./chunk-HYDGFALT.js";
 import "./chunk-5EG33CFQ.js";
+import "./chunk-YWVJCCLG.js";
 import {
   Directionality
 } from "./chunk-HIXKYBRU.js";
@@ -25,9 +28,6 @@ import {
   coerceElement,
   coerceNumberProperty
 } from "./chunk-HMQB5NM2.js";
-import {
-  coerceArray
-} from "./chunk-2ZKSKDON.js";
 import "./chunk-ZI4J2DEW.js";
 import "./chunk-B7NDPCBF.js";
 import "./chunk-AGCF4D2E.js";
@@ -66,11 +66,11 @@ import {
   ɵɵdefineInjector,
   ɵɵdefineNgModule
 } from "./chunk-7LFO7CLP.js";
+import "./chunk-JRFR6BLO.js";
 import {
   animationFrameScheduler,
   merge
 } from "./chunk-HWYXSU2G.js";
-import "./chunk-JRFR6BLO.js";
 import {
   BehaviorSubject,
   Observable,
