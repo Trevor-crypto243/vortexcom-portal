@@ -3,7 +3,7 @@ import {
 } from "./chunk-2OIJXBNH.js";
 import {
   MatCommonModule
-} from "./chunk-DA2DT66C.js";
+} from "./chunk-KJMDWUNC.js";
 import {
   NgModule,
   setClassMetadata,
@@ -38,4 +38,4 @@ var MatPseudoCheckboxModule = class _MatPseudoCheckboxModule {
 export {
   MatPseudoCheckboxModule
 };
-//# sourceMappingURL=chunk-C56VLZ5U.js.map
+//# sourceMappingURL=chunk-6R5JKJXF.js.map

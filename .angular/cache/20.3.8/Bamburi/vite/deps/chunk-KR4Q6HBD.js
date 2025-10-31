@@ -8,7 +8,7 @@ import {
 } from "./chunk-EDWSZU6E.js";
 import {
   MatCommonModule
-} from "./chunk-DA2DT66C.js";
+} from "./chunk-KJMDWUNC.js";
 import {
   ObserversModule
 } from "./chunk-GX23IRDK.js";
@@ -46,4 +46,4 @@ var MatFormFieldModule = class _MatFormFieldModule {
 export {
   MatFormFieldModule
 };
-//# sourceMappingURL=chunk-GE5JM22S.js.map
+//# sourceMappingURL=chunk-KR4Q6HBD.js.map

@@ -3,7 +3,7 @@ import {
 } from "./chunk-OX3NRC6A.js";
 import {
   MatCommonModule
-} from "./chunk-DA2DT66C.js";
+} from "./chunk-KJMDWUNC.js";
 import {
   ChangeDetectionStrategy,
   Component,
@@ -117,4 +117,4 @@ export {
   MatDivider,
   MatDividerModule
 };
-//# sourceMappingURL=chunk-OUHOWQXR.js.map
+//# sourceMappingURL=chunk-WTS5WBPC.js.map

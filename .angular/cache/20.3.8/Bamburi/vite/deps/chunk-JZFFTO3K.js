@@ -2,19 +2,19 @@ import {
   MAT_TOOLTIP_SCROLL_STRATEGY_FACTORY_PROVIDER,
   MatTooltip,
   TooltipComponent
-} from "./chunk-GUWIQN7Q.js";
+} from "./chunk-637TDTL3.js";
 import {
   OverlayModule
-} from "./chunk-W4JNZARG.js";
+} from "./chunk-GPSHJAAI.js";
 import {
   MatCommonModule
-} from "./chunk-DA2DT66C.js";
+} from "./chunk-KJMDWUNC.js";
 import {
   A11yModule
-} from "./chunk-NB2TJXOY.js";
+} from "./chunk-5CDUEDP2.js";
 import {
   CdkScrollableModule
-} from "./chunk-HYDGFALT.js";
+} from "./chunk-HRSDQALR.js";
 import {
   NgModule,
   setClassMetadata,
@@ -51,4 +51,4 @@ var MatTooltipModule = class _MatTooltipModule {
 export {
   MatTooltipModule
 };
-//# sourceMappingURL=chunk-XP7AEIXN.js.map
+//# sourceMappingURL=chunk-JZFFTO3K.js.map

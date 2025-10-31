@@ -1,6 +1,6 @@
 import {
   HighContrastModeDetector
-} from "./chunk-NB2TJXOY.js";
+} from "./chunk-5CDUEDP2.js";
 import {
   BidiModule
 } from "./chunk-HIXKYBRU.js";
@@ -48,4 +48,4 @@ export {
   MATERIAL_SANITY_CHECKS,
   MatCommonModule
 };
-//# sourceMappingURL=chunk-DA2DT66C.js.map
+//# sourceMappingURL=chunk-KJMDWUNC.js.map

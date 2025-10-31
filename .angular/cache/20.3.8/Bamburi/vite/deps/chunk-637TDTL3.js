@@ -2,7 +2,7 @@ import {
   createFlexibleConnectedPositionStrategy,
   createOverlayRef,
   createRepositionScrollStrategy
-} from "./chunk-W4JNZARG.js";
+} from "./chunk-GPSHJAAI.js";
 import {
   ComponentPortal
 } from "./chunk-FDLPYFTJ.js";
@@ -15,13 +15,17 @@ import {
 import {
   AriaDescriber,
   FocusMonitor
-} from "./chunk-NB2TJXOY.js";
+} from "./chunk-5CDUEDP2.js";
 import {
   normalizePassiveListenerOptions
 } from "./chunk-GX23IRDK.js";
 import {
+  ESCAPE,
+  hasModifierKey
+} from "./chunk-R4DALVGK.js";
+import {
   ScrollDispatcher
-} from "./chunk-HYDGFALT.js";
+} from "./chunk-HRSDQALR.js";
 import {
   Directionality
 } from "./chunk-HIXKYBRU.js";
@@ -34,10 +38,6 @@ import {
 import {
   NgClass
 } from "./chunk-B7NDPCBF.js";
-import {
-  ESCAPE,
-  hasModifierKey
-} from "./chunk-R4DALVGK.js";
 import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
@@ -1024,4 +1024,4 @@ export {
   MatTooltip,
   TooltipComponent
 };
-//# sourceMappingURL=chunk-GUWIQN7Q.js.map
+//# sourceMappingURL=chunk-637TDTL3.js.map

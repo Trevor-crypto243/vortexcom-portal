@@ -6,7 +6,7 @@ import {
   createBlockScrollStrategy,
   createGlobalPositionStrategy,
   createOverlayRef
-} from "./chunk-W4JNZARG.js";
+} from "./chunk-GPSHJAAI.js";
 import {
   BasePortalOutlet,
   CdkPortalOutlet,
@@ -19,7 +19,11 @@ import {
   FocusMonitor,
   FocusTrapFactory,
   InteractivityChecker
-} from "./chunk-NB2TJXOY.js";
+} from "./chunk-5CDUEDP2.js";
+import {
+  ESCAPE,
+  hasModifierKey
+} from "./chunk-R4DALVGK.js";
 import {
   _IdGenerator
 } from "./chunk-UQFOMQP2.js";
@@ -32,10 +36,6 @@ import {
 import {
   Platform
 } from "./chunk-ZI4J2DEW.js";
-import {
-  ESCAPE,
-  hasModifierKey
-} from "./chunk-R4DALVGK.js";
 import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
@@ -949,4 +949,4 @@ export {
   Dialog,
   DialogModule
 };
-//# sourceMappingURL=chunk-BEH7GFEI.js.map
+//# sourceMappingURL=chunk-AUGZLDSD.js.map

@@ -4,27 +4,6 @@ import {
   normalizePassiveListenerOptions
 } from "./chunk-GX23IRDK.js";
 import {
-  BreakpointObserver
-} from "./chunk-T4W7CMZ4.js";
-import {
-  isFakeMousedownFromScreenReader,
-  isFakeTouchstartFromScreenReader
-} from "./chunk-UQFOMQP2.js";
-import {
-  _getEventTarget,
-  _getFocusedElementPierceShadowDom,
-  _getShadowRoot
-} from "./chunk-5JKFW7ED.js";
-import {
-  _CdkPrivateStyleLoader
-} from "./chunk-RWIPKUKO.js";
-import {
-  coerceElement
-} from "./chunk-HMQB5NM2.js";
-import {
-  Platform
-} from "./chunk-ZI4J2DEW.js";
-import {
   A,
   ALT,
   CONTROL,
@@ -45,6 +24,27 @@ import {
   ZERO,
   hasModifierKey
 } from "./chunk-R4DALVGK.js";
+import {
+  BreakpointObserver
+} from "./chunk-T4W7CMZ4.js";
+import {
+  isFakeMousedownFromScreenReader,
+  isFakeTouchstartFromScreenReader
+} from "./chunk-UQFOMQP2.js";
+import {
+  _getEventTarget,
+  _getFocusedElementPierceShadowDom,
+  _getShadowRoot
+} from "./chunk-5JKFW7ED.js";
+import {
+  _CdkPrivateStyleLoader
+} from "./chunk-RWIPKUKO.js";
+import {
+  coerceElement
+} from "./chunk-HMQB5NM2.js";
+import {
+  Platform
+} from "./chunk-ZI4J2DEW.js";
 import {
   APP_ID,
   ChangeDetectionStrategy,
@@ -2649,4 +2649,4 @@ export {
   FOCUS_TRAP_INERT_STRATEGY,
   ConfigurableFocusTrapFactory
 };
-//# sourceMappingURL=chunk-NB2TJXOY.js.map
+//# sourceMappingURL=chunk-5CDUEDP2.js.map
