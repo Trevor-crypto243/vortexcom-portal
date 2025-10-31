@@ -1,0 +1,26 @@
+import { Component, ViewEncapsulation } from '@angular/core';
+import { MaterialModule } from '../../material.module';
+import { AppNewCustomersComponent } from 'src/app/components/new-customers/new-customers.component';
+import { AppTotalIncomeComponent } from 'src/app/components/total-income/total-income.component';
+import { AppDailyActivitiesComponent } from 'src/app/components/daily-activities/daily-activities.component';
+import { AppBlogCardsComponent } from 'src/app/components/blog-card/blog-card.component';
+import { AppRevenueForecastComponent } from 'src/app/components/revenue-forecast/revenue-forecast.component';
+import {AppTopSectionComponent} from "../../components/top-section/top-section.component";
+import {AppRevenueProductComponent} from "../../components/revenue-product/revenue-product.component";
+
+@Component({
+  selector: 'app-starter',
+    imports: [
+        MaterialModule,
+        AppNewCustomersComponent,
+        AppTotalIncomeComponent,
+        AppDailyActivitiesComponent,
+        AppBlogCardsComponent,
+        AppRevenueForecastComponent,
+        AppTopSectionComponent,
+        AppRevenueProductComponent,
+    ],
+  templateUrl: './starter.component.html',
+  encapsulation: ViewEncapsulation.None,
+})
+export class StarterComponent {}

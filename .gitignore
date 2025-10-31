@@ -1,0 +1,5 @@
+.idea
+dist/
+package-lock.json
+main.ngtypecheck.ts
+node_modulesnode_modules/
